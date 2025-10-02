@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Perfil</title>
+</head>
+<body>
+
+    <h1>Carlos Henrique Farias Claudino</h1>
+
+    <p>meu nome é carlos. Gosto de aprender coisas novas gosto de lutar jiu e treinar.</p>
+
+    <h2>Coisas que eu gosto:</h2>
+    <ul>
+        <li>Treinar</li>
+        <li>Ouvir música</li>
+        <li>Jogar videogame</li>
+        <li>comer</li>
+        <li>Dormi</li>
+    </ul>
+
+    <img src="nao sei colocar" alt="Minha imagem" width="200">
+
+    <p>
+        <a href="https://www.instagram.com/galego._.bjj?igsh=MWN1ZHVhZjZzZndjYQ==" target="_blank">Meu Instagram</a>
+    </p>
+
+</body>
+</html>
